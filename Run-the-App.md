@@ -1,6 +1,8 @@
 # How to run the app
 
-The app uses different flavors. For debugging, please use the `development` flavor:
+The app uses different flavors. For debugging, please use the `development` flavor.
+
+_There is currently an issue with the apps `build.gradle` file. Change `../../keys/key-release.properties` to `./key-debug.properties` will solve it for you **local**! Please do not stage this change!_
 
 1. Run `flutter pub get` in the `app` directory
 2. Ensure your device (or an emulator) is connected
