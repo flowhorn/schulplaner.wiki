@@ -2,7 +2,7 @@
 
 The app uses different flavors. For debugging, please use the `development` flavor.
 
-_There is currently an issue with the apps `build.gradle` file. Change `../../keys/key-release.properties` to `./key-debug.properties` will solve it for you **local**! Please do not stage this change!_
+_There is currently an issue with the apps `build.gradle` file. Change `../../keys/key-release.properties` to `./schulplaner-debug-key.properties` will solve it for you **local**! Please do not stage this change!_
 
 You need to create the `/app/.env`-file to successfully build the app.
 
